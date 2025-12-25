@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="160dp"
+    android:viewportWidth="120"
+    android:viewportHeight="160">
+
+    <!-- Корпус ведра (трапеция) -->
+    <path
+        android:fillColor="#BBBBBB"
+        android:pathData="M20,30 L100,30 L110,140 L10,140 Z" />
+
+    <!-- Верхний обод ведра -->
+    <path
+        android:fillColor="#999999"
+        android:pathData="M15,30 Q15,20 60,20 Q105,20 105,30" />
+
+    <!-- Ручка ведра -->
+    <path
+        android:strokeColor="#888888"
+        android:strokeWidth="8"
+        android:fillColor="#00000000"
+        android:pathData="M30,25 Q60,0 90,25" />
+
+    <!-- Контуры для красоты -->
+    <path
+        android:strokeColor="#666666"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M20,30 L100,30 L110,140 L10,140 Z" />
+
+    <path
+        android:strokeColor="#666666"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M15,30 Q15,20 60,20 Q105,20 105,30" />
+
+</vector>

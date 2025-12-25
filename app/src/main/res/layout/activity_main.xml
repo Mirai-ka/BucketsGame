@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#F5F5F5">
+
+    <!-- Счёт и лучший -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/score_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Счёт: 0"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginEnd="40dp"/>
+
+        <TextView
+            android:id="@+id/best_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Лучший: -"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Вёдра -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp">
+
+        <com.example.bucketsgame.BucketView
+            android:id="@+id/bucket1"
+            android:layout_width="0dp"
+            android:layout_height="320dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="10dp"/>
+
+        <com.example.bucketsgame.BucketView
+            android:id="@+id/bucket2"
+            android:layout_width="0dp"
+            android:layout_height="320dp"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="10dp"/>
+
+        <com.example.bucketsgame.BucketView
+            android:id="@+id/bucket3"
+            android:layout_width="0dp"
+            android:layout_height="320dp"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"/>
+    </LinearLayout>
+
+    <!-- Кнопки выбора источника -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp">
+
+        <Button
+            android:id="@+id/source1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="ПЕРВОЕ\nВЕДРО"
+            android:textSize="14sp"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/source2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="ВТОРОЕ\nВЕДРО"
+            android:textSize="14sp"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginHorizontal="8dp"/>
+
+        <Button
+            android:id="@+id/source3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="ТРЕТЬЕ\nВЕДРО"
+            android:textSize="14sp"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+    <!-- Кнопки приёмника -->
+    <LinearLayout
+        android:id="@+id/target_layout"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginBottom="20dp">
+
+        <Button
+            android:id="@+id/target_a"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text=""
+            android:backgroundTint="#2196F3"
+            android:layout_marginEnd="16dp"/>
+
+        <Button
+            android:id="@+id/target_b"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text=""
+            android:backgroundTint="#2196F3"/>
+    </LinearLayout>
+
+    <!-- История -->
+    <TextView
+        android:id="@+id/history"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:textSize="15sp"
+        android:scrollbars="vertical"
+        android:textIsSelectable="true"/>
+
+    <!-- Нижние кнопки -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/restart"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Новая игра"
+            android:backgroundTint="#FF5722"
+            android:layout_marginEnd="10dp"/>
+
+        <Button
+            android:id="@+id/hint"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Подсказка"
+            android:backgroundTint="#FFC107"/>
+    </LinearLayout>
+
+</LinearLayout>
